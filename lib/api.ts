@@ -1,10 +1,13 @@
+// lib/api.ts
 import { apiClient } from "./api-client"
 import { ApiClient, ApiClient_Singleton } from "./api-client"
 
-// Export other components and hooks
-export { ApiClient, ApiClient_Singleton }
+// ✅ صدّر apiClient كـ named export
+export { ApiClient, ApiClient_Singleton, apiClient }  
+
+// ✅ صدّر الباقي
 export * from "./api-types"
 export * from "./hooks/use-api"
 
-// Re-export the main client as default for convenience
+// ✅ كمان خليه default عشان اللي عايز يستورده كـ default
 export default apiClient
